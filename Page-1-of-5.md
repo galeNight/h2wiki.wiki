@@ -217,6 +217,7 @@ else
 <button @onclick=UserList>Like User Page</button>
 
 @*Code block for handling Profile page*@
+
 ```@code{
     private List<UserProfile> likedProfiles;
     protected override void OnInitialized()
