@@ -4,7 +4,7 @@
 
 [page 2 of 5](https://github.com/galeNight/h2wiki/wiki/Model-page-2-of-5)
 
-[page 3 of 5 Register](https://github.com/galeNight/h2wiki/wiki/Model-page-3-of-5)
+[page 3 of 5](https://github.com/galeNight/h2wiki/wiki/Model-page-3-of-5)
 
 [page 4 of 5](https://github.com/galeNight/h2wiki/wiki/Model-page-4-of-5)
 
