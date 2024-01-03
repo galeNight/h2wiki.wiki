@@ -1,0 +1,59 @@
+﻿### Razor page for user login
+```
+@page "/UserLogin"
+@using DatingApp.Repository
+@using DatingApp.Models
+@using DatingApp.Service
+@inject UserRepository repo
+@inject NavigationManager NM
+@inject AuthenticationService authService
+@inject Login login
+
+<h3>Login</h3>
+
+<EditForm Model="login" OnValidSubmit="LoginUser">
+    <DataAnnotationsValidator/>
+    <ValidationSummary/>
+    <InputText @bind-Value="login.Username" placeholder ="User name"></InputText>
+    <InputText @bind-Value="login.Password1" placeholder="Password" typeof="password"></InputText>
+    <button type="submit">Login</button>
+    @if (!string.IsNullOrEmpty(errorMessage))
+    {
+        <p class="text-danger">@errorMessage</p>
+    }
+</EditForm>
+```
+
+### Code block for handling user login
+```
+@code {
+    private string errorMessage = "";
+    private void LoginUser()
+    {
+        User user = repo.AuthenticateUser(login.Username, login.Password1);
+
+        if(user != null)
+        {
+            authService.setloggedinUser(user);
+            bool HasProfile = repo.UserHasProfile(user.UserId);
+            if (HasProfile)
+            {
+                // Successful login go to profile if user have one
+                NM.NavigateTo("Profile");
+            }
+            else
+            {
+                //redirect to create a Profile
+                NM.NavigateTo($"/CreateProfile/{user.UserId}");
+            }
+        }
+        else
+        {
+            errorMessage = "Invalid username or password. Please try again";
+        }
+
+        login.Password1 = "";
+        login.Username = "";
+    }
+}
+```
