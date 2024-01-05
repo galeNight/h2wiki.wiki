@@ -3,5 +3,9 @@ This is my project from that course documented to show what i have learnd ind th
 
 
 
-her is a link to my repository where all the code is 
+here is a link to my repository where all the code is 
 [Dattingapp](https://github.com/galeNight/DatingApp/tree/master)
+
+
+here is a link to my diagram of the datingapp database
+[database diagram](https://github.com/galeNight/h2wiki/wiki/Diagram-of-Datingapp)
