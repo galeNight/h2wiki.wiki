@@ -9,3 +9,6 @@ here is a link to my repository where all the code is
 
 here is a link to my diagram of the datingapp database
 [database diagram](https://github.com/galeNight/h2wiki/wiki/Diagram-of-Datingapp)
+
+here is a link to home Page where it is possibale to navigate to other pages
+[Home Pages](https://github.com/galeNight/h2wiki/wiki/Home-Pageses)
