@@ -12,3 +12,6 @@ here is a link to my diagram of the datingapp database
 
 here is a link to home Page where it is possibale to navigate to other pages
 [Home Pages](https://github.com/galeNight/h2wiki/wiki/Home-Pageses)
+
+here is a link to Model Home Page where is is posbale to navigate  to other pages
+[Model home pages](https://github.com/galeNight/h2wiki/wiki/Model-Home-Page)
