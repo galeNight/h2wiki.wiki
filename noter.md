@@ -1,10 +1,17 @@
 ```c#
 //property
 public string Name { get; set;}
+//property can have the following access modifire public, private, proteced and internal
+// a property is typically use to interact with a field that is private
+private string name // field
+publuc string Name // property this is a nother way to write a property
+get{return name;}
+set{name=value;}
 
 // field 
-string name;
-
+private string name;
+//a field can have the access modifire public, private,protected and internal
+// typically a field is private and uses property to access it see example above
 
 //class
 class name()
