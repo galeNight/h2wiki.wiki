@@ -32,4 +32,13 @@ public void person(){}
 //protected accessible within the same class of inheritance. internal accessible within its own assembly, but not from another assembly.
 //returntype is what the method need to return from the code as output
 // parameter is if the metode need a output or input  from other classes of in the same class
+
+//interface
+interface Ianimal //default interface is abstract and public
+{
+void animalsoumd();// interdace methode does not have a body and it cannot have a constructor
+}
+// a interface usess other classes by inheritance symbol :
+// implementation of interface must override all it methode
+// Interfaces can contain properties and methods, but not fields/variables
 ```
