@@ -4,7 +4,7 @@ it is a acronym for Create, Read, Update, Delete
 create table names(
 )
 /* create a table where it is possible to have data in it With is create function 
-select * from is use to get the data in the table With is read funsion
+
 */
 
 /*delete is use to remove data rom the table*/
@@ -14,4 +14,7 @@ DELETE FROM table_name WHERE condition;
 UPDATE table_name
 SET column1 = value1, column2 = value2, ...
 WHERE condition;
+
+/*select * from is use to get the data in the table With is read funsion*/
+SELECT * FROM Customers;
 ```
