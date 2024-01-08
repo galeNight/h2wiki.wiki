@@ -15,6 +15,6 @@ UPDATE table_name
 SET column1 = value1, column2 = value2, ...
 WHERE condition;
 
-/*select * from is use to get the data in the table With is read funsion*/
+/*select * from is use to get the data in the table it is a read function*/
 SELECT * FROM Customers;
 ```
