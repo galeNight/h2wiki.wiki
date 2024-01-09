@@ -8,7 +8,7 @@ create table names(
 /*delete is use to remove data rom the table*/
 DELETE FROM table_name WHERE condition;
 
-/*Update is to alter the hole table or individiual data in the table*/
+/*Update is to modify existing records in table*/
 UPDATE table_name
 SET column1 = value1, column2 = value2,
 WHERE condition;
