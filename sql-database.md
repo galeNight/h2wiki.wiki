@@ -1,11 +1,9 @@
 What is CRUD?
 it is a acronym for Create, Read, Update, Delete
 ```sql
+/* create a table where it is possible to have data in it With is create function usees the create function*/
 create table names(
 )
-/* create a table where it is possible to have data in it With is create function 
-
-*/
 
 /*delete is use to remove data rom the table*/
 DELETE FROM table_name WHERE condition;
