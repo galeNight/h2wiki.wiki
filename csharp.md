@@ -66,7 +66,7 @@ somthing objSomthing = new somthing();
 Console.WriteLine("Add with two int parameter :" + objSomthing.Add(3, 2));
 Console.WriteLine("Add with three int parameter :" + objSomthing.Add(3, 2, 8));
 Console.WriteLine("Add with two float parameter :" + objSomthing.Add(3 f, 22 f));
-Console.WriteLine("Add with two string parameter :" + objSomthingAdd("hello", "world"));
+Console.WriteLine("Add with two string parameter :" + objSomthing.Add("hello", "world"));
 Console.ReadLine();
 
 //In the above example, you can see four methods with the same name, but the type of parameters or several parameters is different.
