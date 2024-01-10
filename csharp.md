@@ -73,4 +73,9 @@ Console.ReadLine();
 //So when you call Add(4,5), the compiler automatically calls the method, which has two integer parameters. 
 //On the other hand, when you call Add(“hello”,”world”), the compiler calls the method, which has two string parameters. 
 //So basically, in method overloading compiler checks, which method should be called at the compilation time.
+
+//lamda
+private static double gange(double a,double b) => a * b;
+//this is a lambda with is typically this sektion () => 
+//it a methode to write a methode quickly and with only one instrustion with implicit return
 ```
