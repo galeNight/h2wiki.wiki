@@ -26,4 +26,5 @@ create proc account
 @pass
 @email
 as begin insert into tablename(name,pass,email) values (@name,@pass,@email) end
+/* a storedprocedure is a way to get connestion with a table with security*/
 ```
