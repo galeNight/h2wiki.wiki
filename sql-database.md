@@ -25,6 +25,9 @@ create procedure name
 @name
 @pass
 @email
-as begin insert into tablename(name,pass,email) values (@name,@pass,@email) end
-/* a storedprocedure is a way to get connestion with a table with security*/
+as 
+begin 
+insert into tablename(name,pass,email) 
+values (@name,@pass,@email) end
+/* a storedprocedure is a way to get connestion with a table with security and it is ther to be call agan and agan*/
 ```
