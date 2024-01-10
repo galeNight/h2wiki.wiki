@@ -42,5 +42,8 @@ void animalsoumd();// interdace methode does not have a body and it cannot have 
 // implementation of interface must override all it methode
 // Interfaces can contain properties and methods, but not fields/variables
 
-
+//override and overload methodes
+public void animalSound(){}
+// when a class has a methode and another class has the same methode name and useing : to inheret from one class too another
+// the parent class overrides the child class methode
 ```
