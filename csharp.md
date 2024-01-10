@@ -41,4 +41,6 @@ void animalsoumd();// interdace methode does not have a body and it cannot have 
 // a interface usess other classes by inheritance symbol :
 // implementation of interface must override all it methode
 // Interfaces can contain properties and methods, but not fields/variables
+
+
 ```
