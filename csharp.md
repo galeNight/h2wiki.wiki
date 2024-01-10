@@ -52,4 +52,25 @@ public void animalSound(){}
 // you tell the program what need to be overrides and what not to
 
 //overload
+class somthing
+{
+ public int add(int num1,int num2){return num1+num2}
+ public int add(int num1,int num2,int num3){return num1+num2+num3}
+ public float add(float num1,float num2){return num1+num2}
+ public string add(string value1,string value2){return value + " "+ value2}
+}
+//Method Overloading means creating multiple methods in a class with the same names but different signatures(Parameters)
+//It permits a class, struct, or interface to declare multiple methods with the same name with unique signatures.
+
+somthing objSomthing = new somthing();
+Console.WriteLine("Add with two int parameter :" + objSomthing.Add(3, 2));
+Console.WriteLine("Add with three int parameter :" + objSomthing.Add(3, 2, 8));
+Console.WriteLine("Add with two float parameter :" + objSomthing.Add(3 f, 22 f));
+Console.WriteLine("Add with two string parameter :" + objSomthingAdd("hello", "world"));
+Console.ReadLine();
+
+//In the above example, you can see four methods with the same name, but the type of parameters or several parameters is different.
+//So when you call Add(4,5), the compiler automatically calls the method, which has two integer parameters. 
+//On the other hand, when you call Add(“hello”,”world”), the compiler calls the method, which has two string parameters. 
+//So basically, in method overloading compiler checks, which method should be called at the compilation time.
 ```
