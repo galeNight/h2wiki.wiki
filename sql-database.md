@@ -21,7 +21,7 @@ SELECT * FROM Products
 ORDER BY Price;
 
 /* this is a stored procedure*/
-create proc 
+create proc account
 @name
 @pass
 @email
