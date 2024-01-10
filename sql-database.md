@@ -19,4 +19,11 @@ SELECT * FROM Customers;
 /* order by key word sort number by lowest to higest*/
 SELECT * FROM Products
 ORDER BY Price;
+
+/* this is a stored procedure */
+create proc addacount
+@name
+@pass
+@email
+as begin insert into tablename(name,pass,email) values (@name,@pass,@email) end
 ```
