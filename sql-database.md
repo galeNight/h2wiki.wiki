@@ -3,6 +3,7 @@ it is a acronym for Create, Read, Update, Delete
 ```sql
 /* create a table where it is possible to have data in it With is create function usees the create function*/
 create table names(
+id /*always add a id row
 )
 
 /*delete is use to remove data rom the table*/
@@ -30,4 +31,13 @@ begin
 insert into tablename(name,pass,email) 
 values (@name,@pass,@email) end
 /* a storedprocedure is a way to get connestion with a table with security and it is ther to be call agan and agan*/
+
+CRUD – hvad står det for?
+Create, Read, Update, Delete
+sgl command to create, read, update, delete
+create /*create data*/
+INSET INTO  /*add data*/
+SELECT * FROM /*read data*/
+UPDATE /*update data*/
+DELETE /*delete data*/
 ```
