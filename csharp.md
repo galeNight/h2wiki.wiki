@@ -77,6 +77,19 @@ Console.ReadLine();
 //lamda
 private static double gange(double a,double b) => a * b;
 //this is a lambda with is typically this sektion () => 
-//it a methode to write a methode quickly and with only one instrustion with implicit return
-```
+//it a methode to write a methode quickly and with only one instruktion with implicit return
 
+```
+Decoupling
+Decoupling also knows as Dependency Injection (DI)teknik to reduce dependencies between object in object-oriented programing
+
+what is Decoupling?
+
+it is a methode to reduce dirict Dependency  between object in the application by making the appilictian more flexible eayser to manetain and
+eayser to test. Decoupling is achieved by introducing an abstraction layer between objects so that they do not need to know about the concrete implementations of their dependencies.
+
+why use Decoupling
+
+* easier to modify and extend code becuse changes in class do not necessarily affect other classes
+* improves testability and easier to replace  a dependency with mock or stub during testing
+* promotes code reuse and makes it easier to share function between different parts of and application
