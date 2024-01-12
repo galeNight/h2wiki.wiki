@@ -79,3 +79,4 @@ private static double gange(double a,double b) => a * b;
 //this is a lambda with is typically this sektion () => 
 //it a methode to write a methode quickly and with only one instrustion with implicit return
 ```
+
